@@ -60,3 +60,11 @@ hook：加代码，打参数日志
 最关键的是哪步？
 找业务相关关键的so，反汇编后猜关键的函数，hook每个函数，打日志，然后执行看是否执行到。
 GBD进行断点，断点后可以看调用栈，参数等
+
+
+
+[Windows上实现iOS APP自动化测试：tidevice + WDA + facebook-wda / appium_测试开发小记的博客-CSDN博客_tidevices wda断开](https://blog.csdn.net/u010698107/article/details/119492403)
+
+tidevice 是阿里开源的一个基于Python的iOS自动化工具，通过逆向iOS通信协议，模拟xcodebuild与手机进行通信，向手机发送特定的指令，来启动WDA，从而可以脱离Mac电脑，能够在Linux、Windows上运行iOS自动化。tidevice基于python实现了libimobiledevice中的功能。
+
+usbmuxd是苹果提供的一个服务，用于USB和TCP协议之间的转换，实现在没有网络的情况下也可以连接设备，iTunes和Xcode就使用到了这个服务，所以在环境安装中需要在windows上安装一个iTunes。
